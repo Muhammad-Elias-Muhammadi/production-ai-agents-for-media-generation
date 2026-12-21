@@ -1,0 +1,10 @@
+{
+  "budget_usd": 10.0,
+  "deadline_minutes": 180.0,
+  "judge_input_per_m": 0.1,
+  "judge_output_per_m": 0.3,
+  "min_pass_rate": 0.5,
+  "parallel": 1,
+  "pause_after": 5,
+  "spot_usd_per_hour": 2.08
+}

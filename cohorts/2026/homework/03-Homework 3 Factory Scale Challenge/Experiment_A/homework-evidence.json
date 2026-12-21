@@ -1,0 +1,374 @@
+{
+  "attempts": {
+    "g01": {
+      "assigned_ids": [
+        "k01",
+        "k02",
+        "k03",
+        "k04",
+        "k05",
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17",
+        "k18",
+        "k19",
+        "k20",
+        "k21",
+        "k22",
+        "k23",
+        "k24",
+        "k25"
+      ],
+      "created": "2026-12-21T19:50:20.796531Z",
+      "finish_basis": "first observed terminal time",
+      "finished": "2026-12-21T19:58:32.897418+00:00",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "state": "CANCELLED"
+    },
+    "g01-resume": {
+      "assigned_ids": [
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17",
+        "k18",
+        "k19",
+        "k20",
+        "k21",
+        "k22",
+        "k23",
+        "k24",
+        "k25"
+      ],
+      "created": "2026-12-21T19:58:42.678356Z",
+      "finished": "2026-12-21T20:05:34.115667+00:00",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "state": "COMPLETED"
+    }
+  },
+  "complete_pngs": {
+    "k01": {
+      "group": "g01",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k01/illustration.png",
+      "last_modified": "2026-12-21T19:56:57+00:00",
+      "sha256": "9aa6e5040948266beca5e0a0ae2896d68d178422a08fc4c702f1b5b074e004dc"
+    },
+    "k02": {
+      "group": "g01",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k02/illustration.png",
+      "last_modified": "2026-12-21T19:56:58+00:00",
+      "sha256": "5b2804e40bb0e3bd89bf74e41a3dce752abf247b3e2c0573cd0d2978ad545a1e"
+    },
+    "k03": {
+      "group": "g01",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k03/illustration.png",
+      "last_modified": "2026-12-21T19:56:59+00:00",
+      "sha256": "0cb40610c622465d279134edeb4e1f8ed46ebdc7536caa0e1ac6a2da625869ab"
+    },
+    "k04": {
+      "group": "g01",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k04/illustration.png",
+      "last_modified": "2026-12-21T19:56:59+00:00",
+      "sha256": "541013d7b0341e9e82d141935a688957369271e4ac68eee10b88bdc2efa4ba4a"
+    },
+    "k05": {
+      "group": "g01",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k05/illustration.png",
+      "last_modified": "2026-12-21T19:57:00+00:00",
+      "sha256": "00bdf45f459b8ca6055398b00cbeb21fb82aef333ff5e3d52ac780a330c309b4"
+    },
+    "k06": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k06/illustration.png",
+      "last_modified": "2026-12-21T20:05:18+00:00",
+      "sha256": "d6a7660dee5a74f8733b0da816b47ced421bddaccae5b9c14da2f2daf053c31a"
+    },
+    "k07": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k07/illustration.png",
+      "last_modified": "2026-12-21T20:05:18+00:00",
+      "sha256": "f8339eaefae3632f9143ec14041121e0900dfce0a227069ec63ebcdc809f66fb"
+    },
+    "k08": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k08/illustration.png",
+      "last_modified": "2026-12-21T20:05:19+00:00",
+      "sha256": "1c6c19dc16c1017604c7b353fa3931389d9fb46b1c10da260c9ba55253223f2a"
+    },
+    "k09": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k09/illustration.png",
+      "last_modified": "2026-12-21T20:05:20+00:00",
+      "sha256": "d15f4048a5d82714ee333379693f79ccd974cc3f7c7c4cadc086fd14dd415024"
+    },
+    "k10": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k10/illustration.png",
+      "last_modified": "2026-12-21T20:05:21+00:00",
+      "sha256": "a96476ce05f3025afbd7c8675160c8aaffa71c87058c0f38157247c63d05dfce"
+    },
+    "k11": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k11/illustration.png",
+      "last_modified": "2026-12-21T20:05:21+00:00",
+      "sha256": "05ed0fa1abda5ea0aa149895a1e3818ec05d40420f1cc2c009ec57130f15fed9"
+    },
+    "k12": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k12/illustration.png",
+      "last_modified": "2026-12-21T20:05:22+00:00",
+      "sha256": "1a2c475152989330afa51e8cdb0746f8d6351e4267664e76237587db32f04f07"
+    },
+    "k13": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k13/illustration.png",
+      "last_modified": "2026-12-21T20:05:23+00:00",
+      "sha256": "2352a4a5561223faf97029ec94a7afc848326999e75b19fb59116901bc05448f"
+    },
+    "k14": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k14/illustration.png",
+      "last_modified": "2026-12-21T20:05:24+00:00",
+      "sha256": "ed6f85bb41f53f46b11bbb36c6616053140da4b680c030a3e373c67634e4e145"
+    },
+    "k15": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k15/illustration.png",
+      "last_modified": "2026-12-21T20:05:25+00:00",
+      "sha256": "23fc332fa561b864edc013c764ce6e24bfe878e35425c4e2a66b6acaef5b6917"
+    },
+    "k16": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k16/illustration.png",
+      "last_modified": "2026-12-21T20:05:25+00:00",
+      "sha256": "e046d0caf31cbf3610fc339e632bf590d65df5dff237b1d98c12d97ec72aa081"
+    },
+    "k17": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k17/illustration.png",
+      "last_modified": "2026-12-21T20:05:26+00:00",
+      "sha256": "cfce5672b1d681dcd35538bb380be3324c1ce07ca393470208af8e4e370a4b58"
+    },
+    "k18": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k18/illustration.png",
+      "last_modified": "2026-12-21T20:05:27+00:00",
+      "sha256": "d18af401c58bb2089797702bbf9d46ef9ffc0c11b268e875cc61353c2de577c1"
+    },
+    "k19": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k19/illustration.png",
+      "last_modified": "2026-12-21T20:05:28+00:00",
+      "sha256": "ef093b595715a8f5ae667194a8a14ac04b23e4175f14b7684c346d52183e6284"
+    },
+    "k20": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k20/illustration.png",
+      "last_modified": "2026-12-21T20:05:29+00:00",
+      "sha256": "b941a97d79393dae8cd6e74c2dcaff94c4248c4d2bbed44b5d49b55e651d5e0c"
+    },
+    "k21": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k21/illustration.png",
+      "last_modified": "2026-12-21T20:05:29+00:00",
+      "sha256": "a4f390863bd67d16fcc68192fa4770c2fea180ada0af1555a2fb2126e5455af4"
+    },
+    "k22": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k22/illustration.png",
+      "last_modified": "2026-12-21T20:05:30+00:00",
+      "sha256": "43c29a4b1f4e26d62db160071c33dc4ba94c90a59bcf251f0797130522831439"
+    },
+    "k23": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k23/illustration.png",
+      "last_modified": "2026-12-21T20:05:31+00:00",
+      "sha256": "63ff6bb8c043f34a84f71601612ddd5d27fada64371c56b9dc14d978bc4c853a"
+    },
+    "k24": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k24/illustration.png",
+      "last_modified": "2026-12-21T20:05:32+00:00",
+      "sha256": "00561cf6fb4c69de2718df4c3f405a335fbc9bad1e7e52565a74e10c8b8fa6a7"
+    },
+    "k25": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k25/illustration.png",
+      "last_modified": "2026-12-21T20:05:33+00:00",
+      "sha256": "391fe5f5845bbcefe74958b3972c062ba33e678884b60cb9efe0c31454f90f73"
+    }
+  },
+  "ended_at": "2026-12-21T20:15:44.681713+00:00",
+  "gpu_cost_usd": 0.5220442921777778,
+  "judge_cost_usd": 0.0005248,
+  "original_fingerprints": {
+    "k01": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k01/illustration.png",
+      "last_modified": "2026-12-21T19:56:57+00:00",
+      "sha256": "9aa6e5040948266beca5e0a0ae2896d68d178422a08fc4c702f1b5b074e004dc"
+    },
+    "k02": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k02/illustration.png",
+      "last_modified": "2026-12-21T19:56:58+00:00",
+      "sha256": "5b2804e40bb0e3bd89bf74e41a3dce752abf247b3e2c0573cd0d2978ad545a1e"
+    },
+    "k03": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k03/illustration.png",
+      "last_modified": "2026-12-21T19:56:59+00:00",
+      "sha256": "0cb40610c622465d279134edeb4e1f8ed46ebdc7536caa0e1ac6a2da625869ab"
+    },
+    "k04": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k04/illustration.png",
+      "last_modified": "2026-12-21T19:56:59+00:00",
+      "sha256": "541013d7b0341e9e82d141935a688957369271e4ac68eee10b88bdc2efa4ba4a"
+    },
+    "k05": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k05/illustration.png",
+      "last_modified": "2026-12-21T19:57:00+00:00",
+      "sha256": "00bdf45f459b8ca6055398b00cbeb21fb82aef333ff5e3d52ac780a330c309b4"
+    }
+  },
+  "original_fingerprints_unchanged": true,
+  "reviews": {
+    "k01": {
+      "fix": "Revise the prompt to specifically request 'traditional Afghan architecture' for the village (e.g., mud-brick houses with specific architectural details common to Afghanistan).  Add 'soft, warm golden light' to the sunrise description. Remove the planet from the sky. Consider adding details to the child's clothing to suggest a cultural context.",
+      "id": "k01",
+      "image_sha256": "9aa6e5040948266beca5e0a0ae2896d68d178422a08fc4c702f1b5b074e004dc",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k01/illustration.png",
+      "name": "Emma",
+      "reasons": [
+        "The village, while present, doesn't strongly convey a 'traditional Afghan' aesthetic. It's a generic mountain village.",
+        "The sunrise is very bright and doesn't feel 'soft golden'. It's more of a harsh orange/yellow.",
+        "The image depicts a planet in the sky, which wasn't requested and detracts from the storybook feel."
+      ],
+      "tokens_in": 423,
+      "tokens_out": 180,
+      "verdict": "RETRY"
+    },
+    "k02": {
+      "fix": "N/A - All requirements met.",
+      "id": "k02",
+      "image_sha256": "5b2804e40bb0e3bd89bf74e41a3dce752abf247b3e2c0573cd0d2978ad545a1e",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k02/illustration.png",
+      "name": "Lucas",
+      "reasons": [],
+      "tokens_in": 430,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k03": {
+      "fix": "N/A - All requirements met.",
+      "id": "k03",
+      "image_sha256": "0cb40610c622465d279134edeb4e1f8ed46ebdc7536caa0e1ac6a2da625869ab",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k03/illustration.png",
+      "name": "Noah",
+      "reasons": [],
+      "tokens_in": 428,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k04": {
+      "fix": "Revise the prompt to specifically state the child *must* be actively using or playing with a paint set. For example: 'Scene: Warm children's storybook illustration, a clearly visible 6-year-old child happily *painting with* a paint set, in the foreground of a traditional Afghan mountain village...'",
+      "id": "k04",
+      "image_sha256": "541013d7b0341e9e82d141935a688957369271e4ac68eee10b88bdc2efa4ba4a",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k04/illustration.png",
+      "name": "Sofia",
+      "reasons": [
+        "The child is present, but is not using or playing with a paint set. They are standing next to a gift.",
+        "The gift is prominent, but it is not the paint set requested."
+      ],
+      "tokens_in": 428,
+      "tokens_out": 139,
+      "verdict": "RETRY"
+    },
+    "k05": {
+      "fix": "N/A - All requirements met.",
+      "id": "k05",
+      "image_sha256": "00bdf45f459b8ca6055398b00cbeb21fb82aef333ff5e3d52ac780a330c309b4",
+      "job_id": "aijob-e00wafp0wsf361dh1p",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k05/illustration.png",
+      "name": "Mika",
+      "reasons": [],
+      "tokens_in": 426,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k06": {
+      "fix": "Modify the prompt to: 'Warm children's storybook illustration, a clearly visible 4-year-old child happily *playing with* a plush reindeer, in the foreground of a traditional *Afghan* mountain village. Mud-brick houses with Afghan architectural details, mountain peaks, soft golden sunrise, colorful painterly art, clear composition with the child and gift prominent, no lettering, no logos, no watermark. Ensure the reindeer is clearly a plush toy.'",
+      "id": "k06",
+      "image_sha256": "d6a7660dee5a74f8733b0da816b47ced421bddaccae5b9c14da2f2daf053c31a",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k06/illustration.png",
+      "name": "Aino",
+      "reasons": [
+        "The child is present, but is *standing* near a deer, not *using or playing with* a plush reindeer as specified in the brief. The deer appears to be a real deer, not a plush toy.",
+        "While the village *looks* traditional, it doesn't specifically read as Afghan. The prompt asked for a 'traditional Afghan mountain village'. More specific architectural details would help."
+      ],
+      "tokens_in": 428,
+      "tokens_out": 207,
+      "verdict": "RETRY"
+    },
+    "k07": {
+      "fix": "Revise the prompt to specifically state the child is *kicking* or *heading* the soccer ball, or otherwise actively playing with it. Also, add 'a 10 year old child' to the prompt to reinforce the age requirement.",
+      "id": "k07",
+      "image_sha256": "f8339eaefae3632f9143ec14041121e0900dfce0a227069ec63ebcdc809f66fb",
+      "job_id": "aijob-e00esbababywgeqz2y",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k07/illustration.png",
+      "name": "Oliver",
+      "reasons": [
+        "The soccer ball is floating in the air, not being *used or played with* by the child. It's above the child's head.",
+        "The child appears younger than 10 years old."
+      ],
+      "tokens_in": 429,
+      "tokens_out": 127,
+      "verdict": "RETRY"
+    }
+  },
+  "started_at": "2026-12-21T19:50:17.780821+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "accepted_illustrations": 3,
+  "actual_wall_min": 25.448,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "completed_records": 25,
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "job_ids": [
+    "aijob-e00wafp0wsf361dh1p",
+    "aijob-e00esbababywgeqz2y"
+  ],
+  "outcome": "minimum judge pass rate not met",
+  "peak_parallel_jobs": 1,
+  "records": 200,
+  "regenerated_count": 0,
+  "reviewed_illustrations": 7,
+  "total_cost_usd": 0.522569
+}

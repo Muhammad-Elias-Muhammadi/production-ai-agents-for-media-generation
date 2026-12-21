@@ -1,0 +1,12 @@
+{
+  "id": "k02",
+  "name": "Lucas",
+  "job_id": "aijob-e00wafp0wsf361dh1p",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k02/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 430,
+  "tokens_out": 33,
+  "image_sha256": "5b2804e40bb0e3bd89bf74e41a3dce752abf247b3e2c0573cd0d2978ad545a1e",
+  "reasons": [],
+  "fix": "N/A - All requirements met."
+}

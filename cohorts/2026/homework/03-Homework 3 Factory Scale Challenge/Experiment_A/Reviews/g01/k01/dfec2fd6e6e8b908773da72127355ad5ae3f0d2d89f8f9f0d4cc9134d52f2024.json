@@ -1,0 +1,16 @@
+{
+  "id": "k01",
+  "name": "Emma",
+  "job_id": "aijob-e00wafp0wsf361dh1p",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k01/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 423,
+  "tokens_out": 180,
+  "image_sha256": "9aa6e5040948266beca5e0a0ae2896d68d178422a08fc4c702f1b5b074e004dc",
+  "reasons": [
+    "The village, while present, doesn't strongly convey a 'traditional Afghan' aesthetic. It's a generic mountain village.",
+    "The sunrise is very bright and doesn't feel 'soft golden'. It's more of a harsh orange/yellow.",
+    "The image depicts a planet in the sky, which wasn't requested and detracts from the storybook feel."
+  ],
+  "fix": "Revise the prompt to specifically request 'traditional Afghan architecture' for the village (e.g., mud-brick houses with specific architectural details common to Afghanistan).  Add 'soft, warm golden light' to the sunrise description. Remove the planet from the sky. Consider adding details to the child's clothing to suggest a cultural context."
+}

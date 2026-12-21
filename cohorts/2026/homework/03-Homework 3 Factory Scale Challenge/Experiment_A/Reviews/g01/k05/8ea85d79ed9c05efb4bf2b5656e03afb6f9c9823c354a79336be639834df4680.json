@@ -1,0 +1,12 @@
+{
+  "id": "k05",
+  "name": "Mika",
+  "job_id": "aijob-e00wafp0wsf361dh1p",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k05/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 426,
+  "tokens_out": 33,
+  "image_sha256": "00bdf45f459b8ca6055398b00cbeb21fb82aef333ff5e3d52ac780a330c309b4",
+  "reasons": [],
+  "fix": "N/A - All requirements met."
+}

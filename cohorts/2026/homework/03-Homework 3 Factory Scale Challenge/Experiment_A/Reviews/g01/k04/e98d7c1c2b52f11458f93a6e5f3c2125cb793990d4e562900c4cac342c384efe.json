@@ -1,0 +1,15 @@
+{
+  "id": "k04",
+  "name": "Sofia",
+  "job_id": "aijob-e00wafp0wsf361dh1p",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01/cards/k04/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 428,
+  "tokens_out": 139,
+  "image_sha256": "541013d7b0341e9e82d141935a688957369271e4ac68eee10b88bdc2efa4ba4a",
+  "reasons": [
+    "The child is present, but is not using or playing with a paint set. They are standing next to a gift.",
+    "The gift is prominent, but it is not the paint set requested."
+  ],
+  "fix": "Revise the prompt to specifically state the child *must* be actively using or playing with a paint set. For example: 'Scene: Warm children's storybook illustration, a clearly visible 6-year-old child happily *painting with* a paint set, in the foreground of a traditional Afghan mountain village...'"
+}

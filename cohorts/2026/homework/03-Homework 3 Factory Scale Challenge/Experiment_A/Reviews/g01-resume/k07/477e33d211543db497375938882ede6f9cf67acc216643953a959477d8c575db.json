@@ -1,0 +1,15 @@
+{
+  "id": "k07",
+  "name": "Oliver",
+  "job_id": "aijob-e00esbababywgeqz2y",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k07/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 429,
+  "tokens_out": 127,
+  "image_sha256": "f8339eaefae3632f9143ec14041121e0900dfce0a227069ec63ebcdc809f66fb",
+  "reasons": [
+    "The soccer ball is floating in the air, not being *used or played with* by the child. It's above the child's head.",
+    "The child appears younger than 10 years old."
+  ],
+  "fix": "Revise the prompt to specifically state the child is *kicking* or *heading* the soccer ball, or otherwise actively playing with it. Also, add 'a 10 year old child' to the prompt to reinforce the age requirement."
+}

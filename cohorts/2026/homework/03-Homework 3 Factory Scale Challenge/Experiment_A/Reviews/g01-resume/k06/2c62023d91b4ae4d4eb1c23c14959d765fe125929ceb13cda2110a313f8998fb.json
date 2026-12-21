@@ -1,0 +1,15 @@
+{
+  "id": "k06",
+  "name": "Aino",
+  "job_id": "aijob-e00esbababywgeqz2y",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-20261221-194616/g01-resume/cards/k06/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 428,
+  "tokens_out": 207,
+  "image_sha256": "d6a7660dee5a74f8733b0da816b47ced421bddaccae5b9c14da2f2daf053c31a",
+  "reasons": [
+    "The child is present, but is *standing* near a deer, not *using or playing with* a plush reindeer as specified in the brief. The deer appears to be a real deer, not a plush toy.",
+    "While the village *looks* traditional, it doesn't specifically read as Afghan. The prompt asked for a 'traditional Afghan mountain village'. More specific architectural details would help."
+  ],
+  "fix": "Modify the prompt to: 'Warm children's storybook illustration, a clearly visible 4-year-old child happily *playing with* a plush reindeer, in the foreground of a traditional *Afghan* mountain village. Mud-brick houses with Afghan architectural details, mountain peaks, soft golden sunrise, colorful painterly art, clear composition with the child and gift prominent, no lettering, no logos, no watermark. Ensure the reindeer is clearly a plush toy.'"
+}
