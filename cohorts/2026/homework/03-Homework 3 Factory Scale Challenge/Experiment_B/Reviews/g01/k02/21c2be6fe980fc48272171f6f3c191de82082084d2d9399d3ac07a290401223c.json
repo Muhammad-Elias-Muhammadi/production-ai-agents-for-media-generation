@@ -1,0 +1,15 @@
+{
+  "id": "k02",
+  "name": "Lucas",
+  "job_id": "aijob-e00pa5qyqa1awvdxsb",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k02/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 451,
+  "tokens_out": 102,
+  "image_sha256": "00919601dd7025388f91a78e02140ae12ced06e27936e7845f75acf4ee75b7b0",
+  "reasons": [
+    "There is a logo/watermark visible in the bottom left corner ('creative.ai').",
+    "The child appears older than 5 years old."
+  ],
+  "fix": "Revise the prompt to explicitly state 'No logos, watermarks, or signatures'. Also, add 'a young child, approximately 5 years old' to the description of the child."
+}

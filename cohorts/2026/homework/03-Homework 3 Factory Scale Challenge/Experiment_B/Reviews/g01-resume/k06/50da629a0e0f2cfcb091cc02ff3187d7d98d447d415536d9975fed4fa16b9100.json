@@ -1,0 +1,17 @@
+{
+  "id": "k06",
+  "name": "Aino",
+  "job_id": "aijob-e00pgpkq489syxatt2",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k06/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 449,
+  "tokens_out": 159,
+  "image_sha256": "d03b69bd907f6aaf93222ac713ec09f46dbb605cb7fb4d6e4be66600bc004b21",
+  "reasons": [
+    "There are two children visible, the brief requests *one* clearly visible child.",
+    "The reindeer is not plush - it appears to be a real reindeer.",
+    "There is readable lettering/a signature in the bottom left corner.",
+    "There is a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically state 'one child' and 'a plush reindeer'. Add 'no signatures or visible artist markings' to the 'Must not show' section. Consider adding 'the child is hugging, holding, or otherwise interacting with the reindeer' to ensure the 'using or playing with' requirement is met."
+}

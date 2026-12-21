@@ -1,0 +1,15 @@
+{
+  "id": "k10",
+  "name": "Isla",
+  "job_id": "aijob-e00pgpkq489syxatt2",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k10/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 449,
+  "tokens_out": 164,
+  "image_sha256": "cd2e0caa8f8321104a8b1ea651adb0651edeb3c137e1cdc96a6a3906f4f8e148",
+  "reasons": [
+    "The lettering on the book *is* readable, violating the 'Must not show' condition.",
+    "The child is not actively *using* or *playing* with the book, they are simply holding it open. The brief asks for active engagement."
+  ],
+  "fix": "Revise the prompt to emphasize the child's interaction with the book. For example: 'Children's storybook illustration of one clearly visible 8-year-old child *reading* a storybook, or *pointing at pictures* in a storybook.' Also, add 'ensure no text is visible on the book' to the 'Must not show' section to reinforce that requirement."
+}

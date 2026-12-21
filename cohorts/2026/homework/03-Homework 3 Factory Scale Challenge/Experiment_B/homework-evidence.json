@@ -1,0 +1,286 @@
+{
+  "attempts": {
+    "g01": {
+      "assigned_ids": [
+        "k01",
+        "k02",
+        "k03",
+        "k04",
+        "k05",
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10"
+      ],
+      "created": "2026-12-21T20:24:03.474210Z",
+      "finish_basis": "first observed terminal time",
+      "finished": "2026-12-21T20:32:04.634591+00:00",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "state": "CANCELLED"
+    },
+    "g01-resume": {
+      "assigned_ids": [
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10"
+      ],
+      "created": "2026-12-21T20:35:38.417700Z",
+      "finished": "2026-12-21T20:42:09.776001+00:00",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "state": "COMPLETED"
+    }
+  },
+  "complete_pngs": {
+    "k01": {
+      "group": "g01",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k01/illustration.png",
+      "last_modified": "2026-12-21T20:30:24+00:00",
+      "sha256": "44c316db00835faa478beb727cc29a84058efc66495b77150a10294b2c110bb0"
+    },
+    "k02": {
+      "group": "g01",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k02/illustration.png",
+      "last_modified": "2026-12-21T20:30:25+00:00",
+      "sha256": "00919601dd7025388f91a78e02140ae12ced06e27936e7845f75acf4ee75b7b0"
+    },
+    "k03": {
+      "group": "g01",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k03/illustration.png",
+      "last_modified": "2026-12-21T20:30:26+00:00",
+      "sha256": "65ece7cf1b0f614cdaefda46c85277c34ecfa75100ef15565a6eb7f68f7bd227"
+    },
+    "k04": {
+      "group": "g01",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k04/illustration.png",
+      "last_modified": "2026-12-21T20:30:27+00:00",
+      "sha256": "64e71f3296263bdca163fb746e04de04917cb46d48c119c07b3d2e973bab14f6"
+    },
+    "k05": {
+      "group": "g01",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k05/illustration.png",
+      "last_modified": "2026-12-21T20:30:28+00:00",
+      "sha256": "d9ddffe74f02a5e759766588db486f623d9c64e0a2f9edd8d43a4fa5a137b298"
+    },
+    "k06": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k06/illustration.png",
+      "last_modified": "2026-12-21T20:42:05+00:00",
+      "sha256": "d03b69bd907f6aaf93222ac713ec09f46dbb605cb7fb4d6e4be66600bc004b21"
+    },
+    "k07": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k07/illustration.png",
+      "last_modified": "2026-12-21T20:42:06+00:00",
+      "sha256": "3455b85adf724f0d0a3ae5d049ca3279188c04c0609d360390c63b411e5baa8a"
+    },
+    "k08": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k08/illustration.png",
+      "last_modified": "2026-12-21T20:42:07+00:00",
+      "sha256": "211640dc2d11be38361f9043ad0d0b69bfb81e7312c19d4030979949e0667830"
+    },
+    "k09": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k09/illustration.png",
+      "last_modified": "2026-12-21T20:42:07+00:00",
+      "sha256": "26d065a5333ace81207bc8460d9582692181cf731d8409d52103b0cc993c9412"
+    },
+    "k10": {
+      "group": "g01-resume",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k10/illustration.png",
+      "last_modified": "2026-12-21T20:42:08+00:00",
+      "sha256": "cd2e0caa8f8321104a8b1ea651adb0651edeb3c137e1cdc96a6a3906f4f8e148"
+    }
+  },
+  "ended_at": "2026-12-21T20:43:17.820538+00:00",
+  "gpu_cost_usd": 0.5041219051555555,
+  "judge_cost_usd": 0.0007880999999999999,
+  "original_fingerprints": {
+    "k01": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k01/illustration.png",
+      "last_modified": "2026-12-21T20:30:24+00:00",
+      "sha256": "44c316db00835faa478beb727cc29a84058efc66495b77150a10294b2c110bb0"
+    },
+    "k02": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k02/illustration.png",
+      "last_modified": "2026-12-21T20:30:25+00:00",
+      "sha256": "00919601dd7025388f91a78e02140ae12ced06e27936e7845f75acf4ee75b7b0"
+    },
+    "k03": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k03/illustration.png",
+      "last_modified": "2026-12-21T20:30:26+00:00",
+      "sha256": "65ece7cf1b0f614cdaefda46c85277c34ecfa75100ef15565a6eb7f68f7bd227"
+    },
+    "k04": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k04/illustration.png",
+      "last_modified": "2026-12-21T20:30:27+00:00",
+      "sha256": "64e71f3296263bdca163fb746e04de04917cb46d48c119c07b3d2e973bab14f6"
+    },
+    "k05": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k05/illustration.png",
+      "last_modified": "2026-12-21T20:30:28+00:00",
+      "sha256": "d9ddffe74f02a5e759766588db486f623d9c64e0a2f9edd8d43a4fa5a137b298"
+    }
+  },
+  "original_fingerprints_unchanged": true,
+  "reviews": {
+    "k01": {
+      "fix": "N/A - All requirements met.",
+      "id": "k01",
+      "image_sha256": "44c316db00835faa478beb727cc29a84058efc66495b77150a10294b2c110bb0",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k01/illustration.png",
+      "name": "Emma",
+      "reasons": [],
+      "tokens_in": 447,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k02": {
+      "fix": "Revise the prompt to explicitly state 'No logos, watermarks, or signatures'. Also, add 'a young child, approximately 5 years old' to the description of the child.",
+      "id": "k02",
+      "image_sha256": "00919601dd7025388f91a78e02140ae12ced06e27936e7845f75acf4ee75b7b0",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k02/illustration.png",
+      "name": "Lucas",
+      "reasons": [
+        "There is a logo/watermark visible in the bottom left corner ('creative.ai').",
+        "The child appears older than 5 years old."
+      ],
+      "tokens_in": 451,
+      "tokens_out": 102,
+      "verdict": "RETRY"
+    },
+    "k03": {
+      "fix": "Revise the prompt to explicitly state 'No signatures or text of any kind'. Also, add 'The child is actively assembling or operating the robot kit' to emphasize the action required.",
+      "id": "k03",
+      "image_sha256": "65ece7cf1b0f614cdaefda46c85277c34ecfa75100ef15565a6eb7f68f7bd227",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k03/illustration.png",
+      "name": "Noah",
+      "reasons": [
+        "There is illegible text/signatures in the bottom left and right corners, which constitutes a watermark/logo/lettering.",
+        "While a child is present with a robot, the interaction isn't *actively* using or playing with it. The child is looking at it, but not demonstrably engaged in building or operating it."
+      ],
+      "tokens_in": 449,
+      "tokens_out": 138,
+      "verdict": "RETRY"
+    },
+    "k04": {
+      "fix": "Revise the prompt to emphasize the action of painting. For example: 'Children's storybook illustration of one clearly visible 6-year-old child *actively painting* with a paint set. The child and paint set should be the central subjects...' Add 'No signatures or visible artist markings' to the 'Must not show' section.",
+      "id": "k04",
+      "image_sha256": "64e71f3296263bdca163fb746e04de04917cb46d48c119c07b3d2e973bab14f6",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k04/illustration.png",
+      "name": "Sofia",
+      "reasons": [
+        "The child is not *actively* using or playing with the paint set. They are standing near it, holding a brush, but not engaged in painting.",
+        "There is visible lettering/signature in the bottom left corner."
+      ],
+      "tokens_in": 449,
+      "tokens_out": 148,
+      "verdict": "RETRY"
+    },
+    "k05": {
+      "fix": "N/A - All requirements met.",
+      "id": "k05",
+      "image_sha256": "d9ddffe74f02a5e759766588db486f623d9c64e0a2f9edd8d43a4fa5a137b298",
+      "job_id": "aijob-e00pa5qyqa1awvdxsb",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k05/illustration.png",
+      "name": "Mika",
+      "reasons": [],
+      "tokens_in": 447,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k06": {
+      "fix": "Revise the prompt to specifically state 'one child' and 'a plush reindeer'. Add 'no signatures or visible artist markings' to the 'Must not show' section. Consider adding 'the child is hugging, holding, or otherwise interacting with the reindeer' to ensure the 'using or playing with' requirement is met.",
+      "id": "k06",
+      "image_sha256": "d03b69bd907f6aaf93222ac713ec09f46dbb605cb7fb4d6e4be66600bc004b21",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k06/illustration.png",
+      "name": "Aino",
+      "reasons": [
+        "There are two children visible, the brief requests *one* clearly visible child.",
+        "The reindeer is not plush - it appears to be a real reindeer.",
+        "There is readable lettering/a signature in the bottom left corner.",
+        "There is a signature in the bottom right corner."
+      ],
+      "tokens_in": 449,
+      "tokens_out": 159,
+      "verdict": "RETRY"
+    },
+    "k07": {
+      "fix": "Revise the prompt to specifically request 'one 10-year-old child actively kicking a soccer ball'. Add 'focus on a single child' to emphasize the single child requirement. Consider adding 'the child is mid-kick' to clarify the action.",
+      "id": "k07",
+      "image_sha256": "3455b85adf724f0d0a3ae5d049ca3279188c04c0609d360390c63b411e5baa8a",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k07/illustration.png",
+      "name": "Oliver",
+      "reasons": [
+        "There are two children visible, the brief requested *one* clearly visible child.",
+        "The child actively *using* or *playing with* the ball is not clear. One child is running towards the ball, but it's not clear if they are kicking it, about to kick it, or just running near it.",
+        "The age of the children is not clearly 10 years old. They appear younger."
+      ],
+      "tokens_in": 450,
+      "tokens_out": 173,
+      "verdict": "RETRY"
+    },
+    "k08": {
+      "fix": "N/A - All requirements met.",
+      "id": "k08",
+      "image_sha256": "211640dc2d11be38361f9043ad0d0b69bfb81e7312c19d4030979949e0667830",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k08/illustration.png",
+      "name": "Freya",
+      "reasons": [],
+      "tokens_in": 447,
+      "tokens_out": 33,
+      "verdict": "PASS"
+    },
+    "k09": {
+      "fix": "Revise the prompt to explicitly state 'No signatures, logos, or watermarks' and 'a 6-year-old child'. Consider adding 'visible age indicators' to the prompt to help the AI better understand the desired age of the child.",
+      "id": "k09",
+      "image_sha256": "26d065a5333ace81207bc8460d9582692181cf731d8409d52103b0cc993c9412",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k09/illustration.png",
+      "name": "Leo",
+      "reasons": [
+        "There is a signature and logo visible in the bottom left and right corners of the image, violating the 'Must not show' requirement.",
+        "While the child is visible with building blocks, the prompt specified a 6-year-old child. It's difficult to ascertain the child's age from the image."
+      ],
+      "tokens_in": 447,
+      "tokens_out": 149,
+      "verdict": "RETRY"
+    },
+    "k10": {
+      "fix": "Revise the prompt to emphasize the child's interaction with the book. For example: 'Children's storybook illustration of one clearly visible 8-year-old child *reading* a storybook, or *pointing at pictures* in a storybook.' Also, add 'ensure no text is visible on the book' to the 'Must not show' section to reinforce that requirement.",
+      "id": "k10",
+      "image_sha256": "cd2e0caa8f8321104a8b1ea651adb0651edeb3c137e1cdc96a6a3906f4f8e148",
+      "job_id": "aijob-e00pgpkq489syxatt2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k10/illustration.png",
+      "name": "Isla",
+      "reasons": [
+        "The lettering on the book *is* readable, violating the 'Must not show' condition.",
+        "The child is not actively *using* or *playing* with the book, they are simply holding it open. The brief asks for active engagement."
+      ],
+      "tokens_in": 449,
+      "tokens_out": 164,
+      "verdict": "RETRY"
+    }
+  },
+  "started_at": "2026-12-21T20:23:59.140451+00:00"
+}

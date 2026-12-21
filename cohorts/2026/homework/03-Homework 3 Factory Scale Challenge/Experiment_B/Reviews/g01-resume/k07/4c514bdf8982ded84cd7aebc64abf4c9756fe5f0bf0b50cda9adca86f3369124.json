@@ -1,0 +1,16 @@
+{
+  "id": "k07",
+  "name": "Oliver",
+  "job_id": "aijob-e00pgpkq489syxatt2",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k07/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 450,
+  "tokens_out": 173,
+  "image_sha256": "3455b85adf724f0d0a3ae5d049ca3279188c04c0609d360390c63b411e5baa8a",
+  "reasons": [
+    "There are two children visible, the brief requested *one* clearly visible child.",
+    "The child actively *using* or *playing with* the ball is not clear. One child is running towards the ball, but it's not clear if they are kicking it, about to kick it, or just running near it.",
+    "The age of the children is not clearly 10 years old. They appear younger."
+  ],
+  "fix": "Revise the prompt to specifically request 'one 10-year-old child actively kicking a soccer ball'. Add 'focus on a single child' to emphasize the single child requirement. Consider adding 'the child is mid-kick' to clarify the action."
+}

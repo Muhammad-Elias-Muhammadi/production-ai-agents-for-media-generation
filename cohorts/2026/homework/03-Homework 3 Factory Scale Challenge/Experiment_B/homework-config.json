@@ -1,0 +1,20 @@
+{
+  "budget_usd": 5.0,
+  "deadline_minutes": 120.0,
+  "experiment": "B",
+  "group_sizes": {
+    "g01": 10,
+    "g02": 50,
+    "g03": 50,
+    "g04": 50,
+    "g05": 40
+  },
+  "judge_input_per_m": 0.1,
+  "judge_output_per_m": 0.3,
+  "min_pass_rate": 0.5,
+  "minimum_reviews": 10,
+  "parallel": 1,
+  "pause_after": 5,
+  "previous_experiment": "hw3-20261221-194616",
+  "spot_usd_per_hour": 2.08
+}

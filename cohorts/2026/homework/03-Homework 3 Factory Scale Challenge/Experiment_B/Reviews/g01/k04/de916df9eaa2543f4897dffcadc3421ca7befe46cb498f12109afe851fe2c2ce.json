@@ -1,0 +1,15 @@
+{
+  "id": "k04",
+  "name": "Sofia",
+  "job_id": "aijob-e00pa5qyqa1awvdxsb",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k04/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 449,
+  "tokens_out": 148,
+  "image_sha256": "64e71f3296263bdca163fb746e04de04917cb46d48c119c07b3d2e973bab14f6",
+  "reasons": [
+    "The child is not *actively* using or playing with the paint set. They are standing near it, holding a brush, but not engaged in painting.",
+    "There is visible lettering/signature in the bottom left corner."
+  ],
+  "fix": "Revise the prompt to emphasize the action of painting. For example: 'Children's storybook illustration of one clearly visible 6-year-old child *actively painting* with a paint set. The child and paint set should be the central subjects...' Add 'No signatures or visible artist markings' to the 'Must not show' section."
+}

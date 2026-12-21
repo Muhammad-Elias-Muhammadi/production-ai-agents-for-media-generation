@@ -1,0 +1,12 @@
+{
+  "id": "k08",
+  "name": "Freya",
+  "job_id": "aijob-e00pgpkq489syxatt2",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01-resume/cards/k08/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 447,
+  "tokens_out": 33,
+  "image_sha256": "211640dc2d11be38361f9043ad0d0b69bfb81e7312c19d4030979949e0667830",
+  "reasons": [],
+  "fix": "N/A - All requirements met."
+}

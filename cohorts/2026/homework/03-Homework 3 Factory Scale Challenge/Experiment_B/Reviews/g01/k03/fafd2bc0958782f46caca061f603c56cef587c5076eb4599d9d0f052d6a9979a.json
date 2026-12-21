@@ -1,0 +1,15 @@
+{
+  "id": "k03",
+  "name": "Noah",
+  "job_id": "aijob-e00pa5qyqa1awvdxsb",
+  "key": "runs/03-batch-media-generation-at-scale/hw3-opt-20261221-202336/g01/cards/k03/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 449,
+  "tokens_out": 138,
+  "image_sha256": "65ece7cf1b0f614cdaefda46c85277c34ecfa75100ef15565a6eb7f68f7bd227",
+  "reasons": [
+    "There is illegible text/signatures in the bottom left and right corners, which constitutes a watermark/logo/lettering.",
+    "While a child is present with a robot, the interaction isn't *actively* using or playing with it. The child is looking at it, but not demonstrably engaged in building or operating it."
+  ],
+  "fix": "Revise the prompt to explicitly state 'No signatures or text of any kind'. Also, add 'The child is actively assembling or operating the robot kit' to emphasize the action required."
+}
